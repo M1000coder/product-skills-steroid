@@ -1,0 +1,11 @@
+{
+  "name": "product-skills-steroid",
+  "version": "1.0.0",
+  "description": "Build what users keep: ten skills for discovery, UX audits, roadmaps, specs and launch readiness.",
+  "author": {
+    "name": "M1000coder"
+  },
+  "skills": "./skills/",
+  "agents": "./.claude/agents/",
+  "commands": "./.claude/commands/"
+}
